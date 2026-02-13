@@ -1,0 +1,26 @@
+# Mac
+.DS_Store
+
+# ASP.NET
+bin/
+obj/
+.vs/
+
+# React
+node_modules/
+build/
+dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Databases
+*.db
+*.sqlite
+
+# Logs
+logs/

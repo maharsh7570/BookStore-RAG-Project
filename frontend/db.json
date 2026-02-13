@@ -1,0 +1,16 @@
+{
+  "books": [
+    {
+      "id": "2",
+      "title": "Deep Work",
+      "price": 20,
+      "quantity": 1
+    },
+    {
+      "id": "e1cd",
+      "title": "Mars",
+      "price": 165,
+      "quantity": 5
+    }
+  ]
+}
